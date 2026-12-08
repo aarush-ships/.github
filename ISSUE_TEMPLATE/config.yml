@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/aarush-ships
+    about: Please use the repo's Security tab or email contact.agx.studios@gmail.com instead of a public issue.
+  - name: More projects by Aarush
+    url: https://github.com/aarush-ships
+    about: See everything else I've built.
